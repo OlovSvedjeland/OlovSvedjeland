@@ -1,35 +1,17 @@
 ## Hello👋
 
-About me
+## About me
 I study Computer Science at the University of Gothenburg, with a professional background in digital design and production.
 
-My interests include algorithms, mathematical modelling, data science, AI and practical software development.
-Selected projects
-Urban Life Map
+My interests include algorithms, data science, AI and software development.
 
-Data processing and geographic visualisation.
+## Selected projects
 
-OLEQ
-
+### OLEQ
 Audio analysis, digital signal processing and machine learning.
 
-CyberDefender
-
+### CyberDefender
 Object-oriented software development in Java.
-Technical interests
-Python
-
-Java
-
-SQL
-
-Algorithms
-
-Data Science
-
-Machine Learning
-
-DSP
 
 <!--
 **OlovSvedjeland/OlovSvedjeland** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
